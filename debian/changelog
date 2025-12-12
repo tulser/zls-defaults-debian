@@ -1,5 +1,5 @@
-zls-defaults (0.15.0) experimental; urgency=medium
+zls-defaults (0.15.1) experimental; urgency=medium
 
-  * Initial release. (Closes: #XXXXXX)
+  * Change to upstream version 0.15.1
 
- -- W. Connor Yates <self@wcyates.xyz>  Sun, 04 May 2025 15:59:07 -0400
+ -- W. Connor Yates <self@wcyates.xyz>  Fri, 12 Dec 2025 02:15:11 -0500
